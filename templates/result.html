@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Coin Counter Result</title>
+</head>
+<body>
+    <h2>Results</h2>
+    <p><b>Original Image:</b></p>
+    <img src="{{ url_for('static', filename='uploads/' + original_image) }}" width="400">
+
+    <p><b>Processed Image (Coins Detected):</b></p>
+    <img src="{{ url_for('static', filename='uploads/' + processed_image) }}" width="400">
+
+    <h2>Total Coins Detected: {{ coin_count }}</h2>
+
+    <a href="/">Try another image</a>
+</body>
+</html>
